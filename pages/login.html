@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>用户登录 - 山海经</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo" style="font-size:1.5em; font-weight:bold; color:var(--color-vermilion);">山海经</div>
+            <ul>
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="beast.html">异兽图鉴</a></li>
+                <li><a href="mountain.html">山川地理</a></li>
+                <li><a href="story.html">神话传说</a></li>
+                <li><a href="#">原文译注</a></li>
+                <li><a href="#">影音资料</a></li>
+                <li><a href="#">文化影响</a></li>
+                <li><a href="#">互动社区</a></li>
+                <li><a href="login.html">登录/注册</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="login-form">
+            <h2>用户登录</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="username" style="display:none">用户名</label>
+                    <input type="text" id="username" placeholder="请输入6-12位用户名" required>
+                </div>
+                <div class="form-group">
+                    <label for="pwd" style="display:none">密码</label>
+                    <input type="password" id="pwd" placeholder="请输入含字母+数字的密码" required>
+                </div>
+                <div class="radio-group">
+                    <label><input type="radio" name="userType" value="common" checked> 普通用户</label>
+                    <label><input type="radio" name="userType" value="vip"> 会员用户</label>
+                </div>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" id="agree" required> 我已阅读并同意《用户协议》</label>
+                </div>
+                <button type="submit" class="login-btn">登录</button>
+                <p class="tip"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>©2025 山海经古籍网站 | 素材来源于公开文献资料</p>
+    </footer>
+
+    <script src="../js/nav.js"></script>
+    <script src="../js/form.js"></script>
+</body>
+</html>

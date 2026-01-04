@@ -8,17 +8,17 @@
 </head>
 <body>
     <header>
-        <nav>
-            <div class="logo" style="font-size:1.5em; font-weight:bold; color:var(--color-vermilion);">山海经</div>
+        <nav aria-label="主导航">
+            <a class="logo" href="../index.html">山海经</a>
             <ul>
                 <li><a href="../index.html">首页</a></li>
                 <li><a href="beast.html">异兽图鉴</a></li>
                 <li><a href="mountain.html">山川地理</a></li>
                 <li><a href="story.html">神话传说</a></li>
-                <li><a href="#">原文译注</a></li>
-                <li><a href="#">影音资料</a></li>
-                <li><a href="#">文化影响</a></li>
-                <li><a href="#">互动社区</a></li>
+                <li><a href="translation.html">原文译注</a></li>
+                <li><a href="media.html">影音资料</a></li>
+                <li><a href="culture.html">文化影响</a></li>
+                <li><a href="community.html">互动社区</a></li>
                 <li><a href="login.html">登录/注册</a></li>
             </ul>
         </nav>
@@ -27,23 +27,61 @@
     <main>
         <section class="login-form">
             <h2>新用户注册</h2>
-            <form>
+            <form id="registerForm" action="#" method="post">
                 <div class="form-group">
-                    <input type="text" placeholder="请输入用户名" required>
+                    <label for="regUsername" class="sr-only">用户名</label>
+                    <input type="text" id="regUsername" name="username" placeholder="请输入用户名（6-12位）" autocomplete="username" required>
                 </div>
                 <div class="form-group">
-                    <input type="email" placeholder="请输入邮箱" required>
+                    <label for="regEmail" class="sr-only">邮箱</label>
+                    <input type="email" id="regEmail" name="email" placeholder="请输入邮箱" autocomplete="email" required>
                 </div>
                 <div class="form-group">
-                    <input type="password" placeholder="设置密码" required>
+                    <label for="regPwd" class="sr-only">设置密码</label>
+                    <input type="password" id="regPwd" name="password" placeholder="设置密码（字母+数字）" autocomplete="new-password" required>
                 </div>
                 <div class="form-group">
-                    <input type="password" placeholder="确认密码" required>
+                    <label for="regPwd2" class="sr-only">确认密码</label>
+                    <input type="password" id="regPwd2" name="password2" placeholder="确认密码" autocomplete="new-password" required>
+                </div>
+
+                <div class="radio-group" aria-label="性别">
+                    <label><input type="radio" name="gender" value="male" checked> 男</label>
+                    <label><input type="radio" name="gender" value="female"> 女</label>
+                    <label><input type="radio" name="gender" value="other"> 其他</label>
+                </div>
+
+                <div class="form-group">
+                    <label for="regBirthday" class="sr-only">生日</label>
+                    <input type="date" id="regBirthday" name="birthday">
+                </div>
+
+                <div class="form-group">
+                    <label for="regTopic" class="sr-only">最感兴趣栏目</label>
+                    <select id="regTopic" name="topic" required>
+                        <option value="" selected disabled>选择最感兴趣的栏目</option>
+                        <option value="beast">异兽图鉴</option>
+                        <option value="mountain">山川地理</option>
+                        <option value="story">神话传说</option>
+                        <option value="translation">原文译注</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="regAvatar" class="sr-only">上传头像</label>
+                    <input type="file" id="regAvatar" name="avatar" accept="image/*">
+                </div>
+
+                <div class="form-group">
+                    <label for="regBio" class="sr-only">个性签名</label>
+                    <textarea id="regBio" name="bio" placeholder="写一句你最喜欢的《山海经》意象（不少于10字）"></textarea>
+                </div>
+
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="subscribe" value="1"> 订阅站内活动通知</label>
                 </div>
                 <button type="submit" class="login-btn">立即注册</button>
-                <p style="text-align:center; margin-top:10px;">
-                    <a href="login.html" style="color:var(--color-vermilion);">已有账号？去登录</a>
-                </p>
+                <p class="form-footer">已有账号？<a href="login.html">去登录</a></p>
             </form>
         </section>
     </main>

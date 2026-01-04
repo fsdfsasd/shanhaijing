@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-label="旋龟示意图">
+  <rect width="1200" height="700" fill="#fdf6e9"/>
+  <ellipse cx="560" cy="390" rx="280" ry="170" fill="#2b2d42" opacity="0.14"/>
+  <ellipse cx="560" cy="390" rx="210" ry="120" fill="#ffffff" opacity="0.55"/>
+  <path d="M760 360 C 880 340, 980 380, 1060 440" fill="none" stroke="#e63946" stroke-width="14" stroke-linecap="round" opacity="0.22"/>
+  <circle cx="390" cy="330" r="46" fill="#e63946" opacity="0.10"/>
+  <text x="70" y="120" font-size="56" font-family="SimSun, Songti SC, serif" fill="#2b2d42" opacity="0.9">旋龟</text>
+  <text x="72" y="170" font-size="22" font-family="Microsoft YaHei, sans-serif" fill="#666666">异兽示意占位图（可替换为真实素材）</text>
+</svg>
+

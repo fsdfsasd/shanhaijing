@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-label="精卫示意图">
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdf6e9"/>
+      <stop offset="1" stop-color="#f5e8c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#sea)"/>
+  <path d="M0 520 C 120 480, 240 560, 360 520 C 480 480, 600 560, 720 520 C 840 480, 960 560, 1200 520 L 1200 700 L 0 700 Z" fill="#2b2d42" opacity="0.10"/>
+  <path d="M520 320 C 560 290, 620 290, 660 320 C 700 350, 660 410, 590 410 C 520 410, 480 350, 520 320 Z" fill="#2b2d42" opacity="0.16"/>
+  <path d="M660 340 C 730 320, 800 330, 860 360" fill="none" stroke="#e63946" stroke-width="14" stroke-linecap="round" opacity="0.20"/>
+  <text x="70" y="120" font-size="56" font-family="SimSun, Songti SC, serif" fill="#2b2d42" opacity="0.9">精卫</text>
+  <text x="72" y="170" font-size="22" font-family="Microsoft YaHei, sans-serif" fill="#666666">异兽示意占位图（可替换为真实素材）</text>
+</svg>
+

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-label="山海经山川地图示意图">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#fdf6e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#paper)"/>
+  <rect x="60" y="60" width="1080" height="580" rx="18" fill="#ffffff" stroke="#e63946" stroke-width="3" opacity="0.9"/>
+  <path d="M140 520 C 220 430, 320 450, 420 380 C 520 310, 650 290, 760 240 C 880 190, 970 210, 1060 140" fill="none" stroke="#2b2d42" stroke-width="8" stroke-linecap="round" opacity="0.22"/>
+  <path d="M170 250 C 300 210, 380 280, 520 250 C 660 220, 720 320, 860 300 C 980 283, 1040 330, 1100 360" fill="none" stroke="#2b2d42" stroke-width="6" stroke-linecap="round" opacity="0.18"/>
+  <circle cx="420" cy="380" r="14" fill="#e63946" opacity="0.35"/>
+  <circle cx="760" cy="240" r="14" fill="#e63946" opacity="0.35"/>
+  <circle cx="980" cy="283" r="14" fill="#e63946" opacity="0.35"/>
+  <text x="100" y="140" font-size="42" font-family="SimSun, Songti SC, serif" fill="#2b2d42" opacity="0.85">山川地图示意</text>
+  <text x="100" y="190" font-size="22" font-family="Microsoft YaHei, sans-serif" fill="#666666">用于展示名山大川、方位与水系关系（可替换为实际素材）</text>
+</svg>
+

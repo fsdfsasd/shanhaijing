@@ -22,6 +22,22 @@ body {
     line-height: 1.6;
 }
 
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.text-center {
+    text-align: center;
+}
+
 a {
     text-decoration: none;
     color: inherit;
@@ -59,6 +75,17 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--color-vermilion);
+    white-space: nowrap;
+}
+
+.logo:hover {
+    color: var(--color-vermilion);
 }
 
 nav ul {
@@ -143,6 +170,31 @@ main {
     padding: 0 20px;
 }
 
+.placeholder-text {
+    padding: 50px 10px;
+    text-align: center;
+    color: var(--color-text-secondary);
+}
+
+.figure-center {
+    display: grid;
+    justify-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.figure-center img {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    max-width: 100%;
+    height: auto;
+}
+
+.figure-center figcaption {
+    font-size: 0.9em;
+    color: var(--color-text-secondary);
+}
+
 .grid-cards {
     display: grid;
     gap: 20px;
@@ -209,7 +261,8 @@ main {
     margin-bottom: 40px;
 }
 
-.beast-section h2 {
+.beast-section h2,
+.beast-section h3 {
     text-align: center;
     margin-bottom: 30px;
     color: var(--color-deep-blue);
@@ -222,6 +275,7 @@ main {
     overflow: hidden;
     box-shadow: 0 2px 8px rgba(0,0,0,0.1);
     transition: transform 0.3s;
+    cursor: pointer;
 }
 
 .beast-card:hover {
@@ -267,6 +321,10 @@ main {
     font-size: 0.9em;
 }
 
+.detail[hidden] {
+    display: none;
+}
+
 /* Login Form */
 .login-form {
     width: 400px;
@@ -288,7 +346,12 @@ main {
 }
 
 .login-form input[type="text"],
-.login-form input[type="password"] {
+.login-form input[type="email"],
+.login-form input[type="password"],
+.login-form input[type="date"],
+.login-form input[type="file"],
+.login-form select,
+.login-form textarea {
     width: 100%;
     height: 40px;
     padding: 0 10px;
@@ -299,8 +362,29 @@ main {
 }
 
 .login-form input[type="text"]:focus,
-.login-form input[type="password"]:focus {
+.login-form input[type="email"]:focus,
+.login-form input[type="password"]:focus,
+.login-form input[type="date"]:focus,
+.login-form input[type="file"]:focus,
+.login-form select:focus,
+.login-form textarea:focus {
     border-color: var(--color-vermilion);
+}
+
+.login-form textarea {
+    height: 90px;
+    padding: 10px;
+    resize: vertical;
+}
+
+.form-footer {
+    margin-top: 12px;
+    text-align: center;
+    font-size: 0.95em;
+}
+
+.form-footer a {
+    color: var(--color-vermilion);
 }
 
 .radio-group {
@@ -344,6 +428,65 @@ main {
 
 .tip.success {
     color: green;
+}
+
+#loginForm {
+    margin-top: 10px;
+}
+
+/* Media Page */
+.media-grid {
+    display: grid;
+    gap: 20px;
+}
+
+@media (min-width: 768px) {
+    .media-grid {
+        grid-template-columns: repeat(2, 1fr);
+        align-items: start;
+    }
+}
+
+.media-card {
+    background: var(--color-white);
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.media-card h3 {
+    margin-bottom: 10px;
+    color: var(--color-deep-blue);
+}
+
+.media-card video,
+.media-card audio {
+    width: 100%;
+}
+
+/* Community Page */
+.post-list {
+    display: grid;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.post-item {
+    background: var(--color-white);
+    border-radius: 12px;
+    padding: 14px 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.post-item h4 {
+    color: var(--color-deep-blue);
+    margin-bottom: 6px;
+}
+
+.post-meta {
+    font-size: 0.85em;
+    color: var(--color-text-secondary);
+    margin-bottom: 8px;
 }
 
 /* Footer */

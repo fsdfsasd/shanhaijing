@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-label="九尾狐示意图">
+  <rect width="1200" height="700" fill="#fdf6e9"/>
+  <path d="M250 430 C 340 300, 520 290, 620 410 C 700 505, 600 560, 520 560 C 420 560, 210 520, 250 430 Z" fill="#2b2d42" opacity="0.15"/>
+  <path d="M650 420 C 760 360, 870 370, 960 430" fill="none" stroke="#e63946" stroke-width="16" stroke-linecap="round" opacity="0.28"/>
+  <path d="M660 460 C 780 420, 890 430, 1000 470" fill="none" stroke="#e63946" stroke-width="14" stroke-linecap="round" opacity="0.22"/>
+  <path d="M660 500 C 780 480, 900 490, 1030 520" fill="none" stroke="#e63946" stroke-width="12" stroke-linecap="round" opacity="0.18"/>
+  <text x="70" y="120" font-size="56" font-family="SimSun, Songti SC, serif" fill="#2b2d42" opacity="0.9">九尾狐</text>
+  <text x="72" y="170" font-size="22" font-family="Microsoft YaHei, sans-serif" fill="#666666">异兽示意占位图（可替换为真实素材）</text>
+</svg>
+

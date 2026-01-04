@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>互动社区 - 山海经</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <nav aria-label="主导航">
+            <a class="logo" href="../index.html">山海经</a>
+            <ul>
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="beast.html">异兽图鉴</a></li>
+                <li><a href="mountain.html">山川地理</a></li>
+                <li><a href="story.html">神话传说</a></li>
+                <li><a href="translation.html">原文译注</a></li>
+                <li><a href="media.html">影音资料</a></li>
+                <li><a href="culture.html">文化影响</a></li>
+                <li><a href="community.html">互动社区</a></li>
+                <li><a href="login.html">登录/注册</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section-container">
+            <h2>互动社区</h2>
+            <p class="placeholder-text">在这里发布你的读书笔记与素材线索。为演示 DOM 与本地存储，本页发表内容会保存在浏览器 localStorage 中。</p>
+
+            <section class="login-form" aria-label="发帖表单">
+                <h3 class="text-center">发布一条帖子</h3>
+                <form id="communityForm">
+                    <div class="form-group">
+                        <label for="author" class="sr-only">昵称</label>
+                        <input type="text" id="author" name="author" placeholder="你的昵称" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="topic" class="sr-only">话题</label>
+                        <select id="topic" name="topic" required>
+                            <option value="异兽图鉴">异兽图鉴</option>
+                            <option value="山川地理">山川地理</option>
+                            <option value="神话传说">神话传说</option>
+                            <option value="原文译注">原文译注</option>
+                            <option value="素材分享">素材分享</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="title" class="sr-only">标题</label>
+                        <input type="text" id="title" name="title" placeholder="标题（例如：我最喜欢的异兽）" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="content" class="sr-only">内容</label>
+                        <textarea id="content" name="content" placeholder="内容不少于10字" required></textarea>
+                    </div>
+                    <button type="submit" class="login-btn">发布</button>
+                </form>
+            </section>
+
+            <section aria-label="帖子列表">
+                <h3 class="text-center">最新帖子</h3>
+                <div id="postList" class="post-list"></div>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <p>©2025 山海经古籍网站 | 素材来源于公开文献资料</p>
+    </footer>
+
+    <script src="../js/nav.js"></script>
+</body>
+</html>
+

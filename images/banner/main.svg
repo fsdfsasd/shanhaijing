@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-label="山海经封面示意图">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5e8c7"/>
+      <stop offset="1" stop-color="#fdf6e9"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2d42"/>
+      <stop offset="1" stop-color="#666666"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#bg)"/>
+  <path d="M120 520 C 260 410, 420 430, 560 360 C 700 290, 860 280, 1080 170" fill="none" stroke="#e63946" stroke-width="10" stroke-linecap="round" opacity="0.55"/>
+  <path d="M130 560 C 320 520, 430 610, 610 520 C 760 440, 920 470, 1080 420" fill="none" stroke="#2b2d42" stroke-width="6" stroke-linecap="round" opacity="0.25"/>
+  <circle cx="860" cy="240" r="48" fill="#e63946" opacity="0.2"/>
+  <circle cx="920" cy="240" r="28" fill="#e63946" opacity="0.18"/>
+  <circle cx="960" cy="240" r="18" fill="#e63946" opacity="0.16"/>
+  <text x="80" y="160" font-size="72" font-family="SimSun, Songti SC, serif" fill="url(#ink)">山海经</text>
+  <text x="82" y="220" font-size="28" font-family="Microsoft YaHei, sans-serif" fill="#666666">封面示意图（可替换为自制/授权素材）</text>
+  <text x="80" y="620" font-size="20" font-family="Microsoft YaHei, sans-serif" fill="#2b2d42" opacity="0.6">Shan Hai Jing · Classic of Mountains and Seas</text>
+</svg>
+

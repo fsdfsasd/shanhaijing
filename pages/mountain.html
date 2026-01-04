@@ -8,17 +8,17 @@
 </head>
 <body>
     <header>
-        <nav>
-            <div class="logo" style="font-size:1.5em; font-weight:bold; color:var(--color-vermilion);">山海经</div>
+        <nav aria-label="主导航">
+            <a class="logo" href="../index.html">山海经</a>
             <ul>
                 <li><a href="../index.html">首页</a></li>
                 <li><a href="beast.html">异兽图鉴</a></li>
                 <li><a href="mountain.html">山川地理</a></li>
                 <li><a href="story.html">神话传说</a></li>
-                <li><a href="#">原文译注</a></li>
-                <li><a href="#">影音资料</a></li>
-                <li><a href="#">文化影响</a></li>
-                <li><a href="#">互动社区</a></li>
+                <li><a href="translation.html">原文译注</a></li>
+                <li><a href="media.html">影音资料</a></li>
+                <li><a href="culture.html">文化影响</a></li>
+                <li><a href="community.html">互动社区</a></li>
                 <li><a href="login.html">登录/注册</a></li>
             </ul>
         </nav>
@@ -27,10 +27,23 @@
     <main>
         <section class="section-container">
             <h2>山川地理</h2>
-            <p style="text-align:center; padding: 50px;">此处将展示《山海经》中的名山大川地图与考据。</p>
-            <div style="text-align:center;">
-                <img src="../images/map/placeholder.jpg" alt="山川地图示例" style="max-width:100%; height:auto; display:inline-block; border-radius:12px;">
-            </div>
+            <p class="placeholder-text">此处展示《山海经》中的名山大川与方位线索，并结合现代地理进行简要考据。</p>
+
+            <figure class="figure-center">
+                <img src="../images/map/placeholder.svg" alt="山海经山川地图示意图">
+                <figcaption>地图为示意占位图，可替换为自制或公开授权素材。</figcaption>
+            </figure>
+
+            <section aria-label="条目示例">
+                <article>
+                    <h3>昆仑（传说中的神山）</h3>
+                    <p>《山海经》中多次提及昆仑，常被视为诸神活动的核心区域。后世对昆仑的想象逐渐与“天柱”“神都”等概念融合。</p>
+                </article>
+                <article>
+                    <h3>招摇山（南山经开篇）</h3>
+                    <p>南山经以招摇山起首，体现“以山系为纲”的叙述方式：山—水—兽—草木—矿产，形成一套古代地理百科结构。</p>
+                </article>
+            </section>
         </section>
     </main>
 

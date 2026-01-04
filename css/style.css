@@ -140,7 +140,7 @@ main {
 
 /* Quotes Carousel */
 .quotes-container {
-    background-color: var(--color-white);
+    background-color: var(--color-beige);
     padding: 20px;
     text-align: center;
     border-bottom: 1px solid #eee;
@@ -148,7 +148,7 @@ main {
 
 .quote-item {
     font-size: 1.2em;
-    color: var(--color-vermilion);
+    color: var(--color-text-main);
     font-weight: bold;
     display: none; /* JS will handle display */
     animation: fadeIn 0.5s ease-in-out;
